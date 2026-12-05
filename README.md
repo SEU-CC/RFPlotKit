@@ -1,5 +1,9 @@
 # RFPlotKit
 
+[![CI](https://github.com/SEU-CC/RFPlotKit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SEU-CC/RFPlotKit/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
+
 **Lightweight RF data analysis and scientific visualization.** RFPlotKit turns Touchstone networks and frequency-sweep CSV tables into comparable curves, explicit bandwidth intervals, and figures for technical papers.
 
 [中文说明](README_zh.md)
@@ -111,4 +115,4 @@ python -m pip install ".[test]"
 python -m pytest -q
 ```
 
-Private development preview. License pending ownership and authorization confirmation. MIT is proposed.
+RFPlotKit is released under the [MIT License](LICENSE).
